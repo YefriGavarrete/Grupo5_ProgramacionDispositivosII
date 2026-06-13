@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="First_App.Views.ListarPersonas"
+             Title="Listado de Personas">
+    <Grid Padding="20">
+        <ListView x:Name="ListaPersonas"
+                  ItemTapped="ListaPersonas_Tapped"
+                  HasUnevenRows="True"
+                  SeparatorVisibility="Default">
+            
+            
+            <ListView.ItemTemplate>
+                <DataTemplate>
+                    <ViewCell>
+                        <ViewCell.ContextActions>
+                            <MenuItem Text="Eliminar"
+                                      IsDestructive="True"
+                                      Clicked="Eliminar_Clicked"
+                                      CommandParameter="{Binding .}" />
+                        </ViewCell.ContextActions>
+
+                        <Grid Padding="12"
+                              RowDefinitions="Auto,Auto,Auto,Auto"
+                              ColumnDefinitions="Auto,*"
+                              RowSpacing="5"
+                              ColumnSpacing="8">
+
+                            <Label Grid.Row="0"
+                                   Grid.ColumnSpan="2"
+                                   FontAttributes="Bold">
+                                <Label.FormattedText>
+                                    <FormattedString>
+                                        <Span Text="{Binding Nombre}" />
+                                        <Span Text=" "/>
+                                        <Span Text="{Binding Apellido}" />
+                                    </FormattedString>
+                                </Label.FormattedText>
+                            </Label>
+
+                            <Label Grid.Row="1"
+                                   Grid.Column="0"
+                                   Text="Nacimiento:"/>
+                            <Label 
+                                Grid.Row="1"
+                                  Grid.Column="2"
+                                 Text="{Binding FechaNacimiento, StringFormat='{0:dd/MM/yyyy}'}" />
+
+                            <Label Grid.Row="2"
+                                   Grid.Column="0"
+                                   Text="Correo:" />
+                            <Label Grid.Row="2"
+                                   Grid.Column="1"
+                                   Text="{Binding Correo}"
+                                   LineBreakMode="CharacterWrap" />
+                            
+
+                            <Label Grid.Row="3"
+                                   Grid.Column="0"
+                                   Text="Telefono:"/>
+                            <Label Grid.Row="3"
+                                   Grid.Column="1"
+                                   Text="{Binding Telefono}" />
+                        </Grid>
+                    </ViewCell>
+                </DataTemplate>
+            </ListView.ItemTemplate>
+        </ListView>
+    </Grid>
+</ContentPage>

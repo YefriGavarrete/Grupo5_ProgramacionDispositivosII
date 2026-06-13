@@ -1,0 +1,337 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\views\\editarpersona.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\views\\editarpersona.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\views\\pageaddpersonas.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\views\\pageaddpersonas.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\views\\pageaddpersonas.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\views\\pageaddpersonas.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\views\\listarpersonas.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\views\\listarpersonas.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\controllers\\personascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\controllers\\personascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\controllers\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\controllers\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\models\\personas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\models\\personas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\views\\listarpersonas.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\views\\listarpersonas.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\views\\editarpersona.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\views\\editarpersona.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\platforms\\android\\mainapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\platforms\\android\\mainactivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\36.1.43\\tools\\Xamarin.Android.Common.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|c:\\users\\admin\\onedrive\\escritorio\\ucenm-class\\programacion-internet-iii\\first_app\\first_app\\platforms\\android\\androidmanifest.xml||{4E01A4BC-CFCF-452C-8C08-51352512D197}",
+      "RelativeMoniker": "D:0:0:{28D0BCA1-0E0E-FAA4-DA77-9CFE69B2B25B}|First_App\\First_App.csproj|solutionrelative:first_app\\platforms\\android\\androidmanifest.xml||{4E01A4BC-CFCF-452C-8C08-51352512D197}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PageAddPersonas.xaml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Views\\PageAddPersonas.xaml",
+              "RelativeDocumentMoniker": "First_App\\Views\\PageAddPersonas.xaml",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Views\\PageAddPersonas.xaml",
+              "RelativeToolTip": "First_App\\Views\\PageAddPersonas.xaml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-06T01:56:01.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Controllers\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "First_App\\Controllers\\DatabaseService.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Controllers\\DatabaseService.cs",
+              "RelativeToolTip": "First_App\\Controllers\\DatabaseService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwDMAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T01:10:47.934Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PersonasController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Controllers\\PersonasController.cs",
+              "RelativeDocumentMoniker": "First_App\\Controllers\\PersonasController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Controllers\\PersonasController.cs",
+              "RelativeToolTip": "First_App\\Controllers\\PersonasController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBwAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T01:35:05.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ListarPersonas.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Views\\ListarPersonas.xaml.cs",
+              "RelativeDocumentMoniker": "First_App\\Views\\ListarPersonas.xaml.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Views\\ListarPersonas.xaml.cs",
+              "RelativeToolTip": "First_App\\Views\\ListarPersonas.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwDIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T19:10:53.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PageAddPersonas.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Views\\PageAddPersonas.xaml.cs",
+              "RelativeDocumentMoniker": "First_App\\Views\\PageAddPersonas.xaml.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Views\\PageAddPersonas.xaml.cs",
+              "RelativeToolTip": "First_App\\Views\\PageAddPersonas.xaml.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAgwEgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T01:56:23.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditarPersona.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Views\\EditarPersona.xaml.cs",
+              "RelativeDocumentMoniker": "First_App\\Views\\EditarPersona.xaml.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Views\\EditarPersona.xaml.cs",
+              "RelativeToolTip": "First_App\\Views\\EditarPersona.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T23:51:16.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Personas.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Models\\Personas.cs",
+              "RelativeDocumentMoniker": "First_App\\Models\\Personas.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Models\\Personas.cs",
+              "RelativeToolTip": "First_App\\Models\\Personas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T01:54:51.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\App.xaml.cs",
+              "RelativeDocumentMoniker": "First_App\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\App.xaml.cs",
+              "RelativeToolTip": "First_App\\App.xaml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T02:21:17.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "First_App\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\AppShell.xaml.cs",
+              "RelativeToolTip": "First_App\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T17:41:21.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ListarPersonas.xaml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Views\\ListarPersonas.xaml",
+              "RelativeDocumentMoniker": "First_App\\Views\\ListarPersonas.xaml",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Views\\ListarPersonas.xaml",
+              "RelativeToolTip": "First_App\\Views\\ListarPersonas.xaml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAA8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-07T19:07:26.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EditarPersona.xaml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Views\\EditarPersona.xaml",
+              "RelativeDocumentMoniker": "First_App\\Views\\EditarPersona.xaml",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Views\\EditarPersona.xaml",
+              "RelativeToolTip": "First_App\\Views\\EditarPersona.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-07T23:49:21.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainApplication.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Platforms\\Android\\MainApplication.cs",
+              "RelativeDocumentMoniker": "First_App\\Platforms\\Android\\MainApplication.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Platforms\\Android\\MainApplication.cs",
+              "RelativeToolTip": "First_App\\Platforms\\Android\\MainApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T17:40:23.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainActivity.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Platforms\\Android\\MainActivity.cs",
+              "RelativeDocumentMoniker": "First_App\\Platforms\\Android\\MainActivity.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Platforms\\Android\\MainActivity.cs",
+              "RelativeToolTip": "First_App\\Platforms\\Android\\MainActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T22:37:39.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "First_App\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\MainPage.xaml.cs",
+              "RelativeToolTip": "First_App\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T17:41:26.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\App.xaml",
+              "RelativeDocumentMoniker": "First_App\\App.xaml",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\App.xaml",
+              "RelativeToolTip": "First_App\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-06T02:21:11.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Xamarin.Android.Common.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\36.1.43\\tools\\Xamarin.Android.Common.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\36.1.43\\tools\\Xamarin.Android.Common.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\36.1.43\\tools\\Xamarin.Android.Common.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\packs\\Microsoft.Android.Sdk.Windows\\36.1.43\\tools\\Xamarin.Android.Common.targets",
+              "ViewState": "AgIAAEwLAAAAAAAAAAASwE0LAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-06-06T02:26:54.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\MainPage.xaml",
+              "RelativeDocumentMoniker": "First_App\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\MainPage.xaml",
+              "RelativeToolTip": "First_App\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwAIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-24T20:47:09.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "First_App\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Properties\\launchSettings.json",
+              "RelativeToolTip": "First_App\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-23T22:37:18.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "First_App\\Platforms\\Android\\AndroidManifest.xml",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\Escritorio\\UCENM-Class\\Programacion-Internet-III\\First_App\\First_App\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeToolTip": "First_App\\Platforms\\Android\\AndroidManifest.xml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-05-23T22:37:29.669Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
